@@ -1,0 +1,9 @@
+ext {
+    extName = 'NovelFire'
+    extClass = '.NovelFire'
+    extVersionCode = 1
+    isNsfw = false
+    baseUrl = 'https://novelfire.net'
+}
+
+apply from: "$rootDir/common.gradle"
